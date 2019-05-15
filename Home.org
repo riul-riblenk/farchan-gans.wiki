@@ -1,0 +1,7 @@
+Welcome to the farchan-gans wiki!
+* pkg update && pkg upgradr
+* pkg install python2
+* pkg install git
+* git clone https://github.com/farchan-gans/LITESPAM
+* cd LITESPAM
+* sh LITESPAM.sh
